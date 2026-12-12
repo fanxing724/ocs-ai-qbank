@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./docs/project-cover/cover.light.png">
+  <img src="./docs/project-cover/cover.png" alt="OCS AI 题库 项目封面" width="100%">
+</picture>
+
 # 番星ai题库 · 自建版（多平台部署）
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
